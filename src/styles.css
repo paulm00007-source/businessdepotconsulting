@@ -1,0 +1,28 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --ink: #17231f;
+  --paper: #f7f4ec;
+  --paper-2: #efe9db;
+  --forest: #1f3d34;
+  --forest-2: #16302a;
+  --gold: #b98a3d;
+  --gold-light: #d9b876;
+  --line: rgba(23, 35, 31, 0.12);
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
